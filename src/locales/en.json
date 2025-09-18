@@ -1,0 +1,74 @@
+{
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "mes": "MES",
+    "dragFileUpload": "Drag File Upload",
+    "mesReport": "MES Report",
+    "aiChatBot": "AI Chat Bot",
+    "messageBoard": "Message Board",
+    "todoList": "Todo List",
+    "simpleLuckyDraw": "Lucky Draw",
+    "shoppingCart": "Shopping Cart",
+    "inventoryMap": "Inventory Map",
+    "settings": "Settings",
+    "adminSettings": "Admin Settings"
+  },
+  "navbar": {
+    "searchPlaceholder": "Search...",
+    "messages": "Messages",
+    "notifications": "Notifications",
+    "fullscreen": "Fullscreen",
+    "exitFullscreen": "Exit Fullscreen",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "adminSettings": {
+    "language": "Language",
+    "theme": "Theme",
+    "english": "English",
+    "traditionalChinese": "Traditional Chinese",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "userProfile": {
+    "userId": "User ID",
+    "username": "Username",
+    "loginTime": "Login Time",
+    "tokenStatus": "Token Status",
+    "role": {
+      "admin": "Admin",
+      "manager": "Manager",
+      "user": "User",
+      "unknown": "Unknown"
+    },
+    "token": {
+      "invalid": "Invalid",
+      "expired": "Expired",
+      "expiringSoon": "Expiring soon",
+      "valid": "Valid"
+    },
+    "unknown": "Unknown"
+  }
+  ,
+  "mesReport": {
+    "reportFilters": "Report Filters",
+    "selectCategory": "Select category",
+    "generateReport": "Generate Report",
+    "exportExcel": "Export Excel",
+    "exportPDF": "Export PDF",
+    "salesOverview": "Sales Overview",
+    "categoryBreakdown": "Category Breakdown",
+    "reportDetails": "Report Details",
+    "columns": {
+      "id": "ID",
+      "product": "Product",
+      "category": "Category",
+      "sales": "Sales"
+    },
+    "categories": {
+      "electronics": "Electronics",
+      "fashion": "Fashion",
+      "food": "Food"
+    }
+  }
+}

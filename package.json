@@ -1,0 +1,38 @@
+{
+    "name": "enjoy-vue-admin",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "@ant-design/icons-vue": "^7.0.1",
+        "@tailwindcss/vite": "^4.1.12",
+        "@vicons/ionicons5": "^0.13.0",
+        "axios": "^1.11.0",
+        "chart.js": "^4.5.0",
+        "echarts": "^5.6.0",
+        "highlight.js": "^11.11.1",
+        "jspdf": "^3.0.2",
+        "jspdf-autotable": "^5.0.2",
+        "markdown-it": "^14.1.0",
+        "openai": "^5.20.1",
+        "pinia": "^3.0.3",
+        "tailwindcss": "^4.1.12",
+        "topojson-client": "^3.1.0",
+        "vue": "^3.5.17",
+        "vue-chartjs": "^5.3.2",
+        "vue-echarts": "^7.0.3",
+        "vue-i18n": "^12.0.0-alpha.3",
+        "vue-router": "^4.5.1",
+        "xlsx": "^0.18.5"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "^6.0.0",
+        "naive-ui": "^2.42.0",
+        "vite": "^7.0.4"
+    }
+}

@@ -1,0 +1,204 @@
+@import "tailwindcss";
+:root {
+  /* 預設（淺色）拖曳上傳背景色變數，供 .enjoy__file__list 使用 */
+  --n-dragger-color: rgb(250, 250, 252);
+}
+
+.dark-theme {
+  --header-bg: #1f1f1f;
+  --header-color: #eee;
+  /* 深色主題下的拖曳上傳背景色 */
+  --n-dragger-color: rgba(255, 255, 255, 0.03);
+}
+
+/* 若專案使用另一種 dark class（.dark），也一併覆寫變數 */
+.dark {
+  --n-dragger-color: rgba(255, 255, 255, 0.06);
+}
+
+/* main */
+.enjoy__n--layout--content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Header */
+
+.nav__cus__header {
+  display: flex;
+  align-items: center;
+  /* background-color: var(--header-bg); */
+  color: var(--header-color);
+  padding: 16px;
+  height: 64px;
+}
+
+.n__vion_icon.colorplatte {
+  font-size: 20px;
+  top: 2px;
+}
+
+/* Sidebar */
+
+.nav__cus__sidebar {
+  min-height: calc(100vh - 64px);
+}
+
+.n-menu .n-menu-item-content .n-menu-item-content__icon {
+  margin-left: 8px;
+}
+
+/* Main Layout */
+
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+}
+
+/* Main */
+
+.page-wrapper {
+  min-height: calc(100vh - 64px);
+  padding: 15px;
+  background-color: #f0f2f5; /* 淺色模式下的背景色 */
+  color: #333; /* 淺色模式下的文字顏色 */
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.dark .page-wrapper {
+  background-color: #101418; /* 深色模式下的背景色，與 theme.js 中的 bodyColor 相同 */
+  color: rgba(
+    255,
+    255,
+    255,
+    0.7
+  ); /* 深色模式下的文字顏色，與 theme.js 中的 textColor2 相同 */
+}
+
+.dark .n-card {
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px); /* 支援 Safari */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Welcome */
+
+.welcome-section {
+  border-radius: 0 0 24px 24px;
+  /* margin-bottom: 24px; */
+}
+
+.welcome-content,
+.business-metrics {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.welcome-content h1 {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.business-metrics h2 {
+  color: #374151;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 8px;
+}
+
+/* 響應式設計 */
+
+@media (max-width: 1280px) {
+  .welcome-section .grid {
+    grid-template-columns: 1fr;
+  }
+  .welcome-content h1 {
+    font-size: 1.5rem;
+  }
+  .welcome-content .grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .welcome-content h1 {
+    font-size: 1.25rem;
+  }
+  .welcome-content .grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .business-metrics .space-y-3 > * + * {
+    margin-top: 0.5rem;
+  }
+}
+
+/* ChatBot */
+
+.overflow-y-auto {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e0 transparent;
+}
+
+.overflow-y-auto::-webkit-scrollbar {
+  width: 6px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb {
+  background-color: #cbd5e0;
+  border-radius: 3px;
+}
+
+/* 訊息氣泡動畫 */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.flex.items-start {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* FileUploadList */
+
+.enjoy__file__list {
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background-color: var(--n-dragger-color) !important;
+}
+
+.overflow-y-auto {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e0 transparent;
+}
+
+.overflow-y-auto::-webkit-scrollbar {
+  width: 6px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb {
+  background-color: #cbd5e0;
+  border-radius: 3px;
+}
